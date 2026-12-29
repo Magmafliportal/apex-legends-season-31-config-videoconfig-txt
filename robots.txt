@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://magmafliportal.github.io/apex-legends-season-31-config-videoconfig-txt/sitemap.xml
